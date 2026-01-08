@@ -1,0 +1,46 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 0px;
+}
+
+.work-sans{
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+  }
+
+.banner-container{
+    max-width: 1600px;
+    height: 808px;
+    background-image: url(../images/banner/banner1.png);
+    padding-top: 216px;
+}
+.banner-container .banner-info{
+    max-width: 525px;
+    margin-left: 845px;
+    text-align: right;
+    
+}
+.banner-container .banner-info h2{
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;
+    margin-bottom: 24px;
+}
+.banner-container .banner-info p{
+    font-size: 16px;
+    line-height: 26px;
+    color: #444343;
+    margin-bottom: 32px;
+    width: 494px;
+    margin-left: 31px;
+}
+.btn{
+    background-color: #F15B22;
+    padding: 20px 25px;
+    border: none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600px;
+}
